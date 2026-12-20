@@ -4,10 +4,11 @@
     <Hot v-else />
     <Contents>
       <template v-slot:top>
-        <Creamer />
+        <Creamer v-if="Creamer" />
       </template>
       <template v-slot:mid>
-        <Syrup />
+        <Syrup v-if="Syrup"/>
+        <Creamer v-else />
       </template>
       <template v-slot:bottom>
         <Base />

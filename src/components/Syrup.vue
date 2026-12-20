@@ -4,9 +4,12 @@
 
 <script setup lang="ts"></script>
 <style lang="scss" scoped>
+.syrup-color:nth-child($color){
+  background-color: $color;
+}
 .syrup {
   transform: translateY(400%);
-  background-color: #c6c6c6;
+  @include syrup-color(#c6c6c6);
   position: relative;
   width: 100%;
   height: 20%;
