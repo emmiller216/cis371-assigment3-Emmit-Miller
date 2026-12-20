@@ -1,6 +1,17 @@
 <template>
   <div>
     <Beverage :isIced="currentTemp === 'Cold'" />
+    <Creamer :isMilk="Creamer === 'Milk'"/>  
+    <Creamer :isCream="Creamer === 'Cream'"/>  
+    <Creamer :isHaH="Creamer === 'Half and Half'"/>  
+    <Creamer :isnone="Creamer === 'No Cremer'"/>  
+    <Syrup :isVan="Syrup === 'Vanilla'"/>  
+    <Syrup :isCar="Syrup === 'Caramel'"/>
+    <Syrup :isHaze="Syrup === 'Hazelnut'"/>
+    <Syrup :isNone="Syrup === 'No Syrup'"/>
+    <Base :isGTea="Base === 'Green Tea'"/>
+    <Base :isBTea="Base === 'Black Tea'"/>
+    <Base :isCof="Base === 'Coffee'"/>
     <ul>
       <li>
         <template v-for="temp in temps" :key="temp">
@@ -23,6 +34,8 @@
 <script setup lang="ts">
 import Beverage from "./components/Beverage.vue";
 import { temps, currentTemp } from "./stores/beverage";
+import Creamer from "./Creamer.vue";
+import Syrup from "./Syrup.vue";
 </script>
 
 <style lang="scss">
